@@ -2,6 +2,9 @@
 .d-block {
   display: block;
 }
+.d-inline-block {
+  display: inline-block;
+}
 .d-flex {
   display: flex;
 }
@@ -39,6 +42,12 @@
 .absolute {
   position: absolute;
 }
+.inset-0 {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
 
 /* ------------------------ Width ------------------------*/
 .w-100 {
@@ -73,6 +82,9 @@
 }
 .mr-12 {
   margin-right: 12px;
+}
+.mr-14 {
+  margin-right: 14px;
 }
 .mr-16 {
   margin-right: 16px;
@@ -224,6 +236,9 @@
 .brutal-border {
   border: 4px solid #000;
 }
+.brutal-border-sm {
+  border: 2px solid #000;
+}
 /* ------------------------Text  ------------------------*/
 
 /* ----Font Size---- */
@@ -282,16 +297,14 @@
 .text-gray-300 {
   color: var(--color-gray-300);
 }
-/*
-.text-violet-200 {
-  color: var(--color-violet-200);
-}
-.text-violet {
-  color: var(--color-violet-500);
-} */
-
 .text-orange {
   color: var(--color-brand-orange);
+}
+.text-blue-600 {
+  color: var(--color-blue-600);
+}
+.text-red-600 {
+  color: var(--color-red-600);
 }
 
 /* ----Font Properties---- */
@@ -312,14 +325,39 @@
 .bg-white {
   background-color: #fff;
 }
+.bg-black {
+  background-color: #000;
+}
 .bg-brand-yellow {
   background-color: var(--color-brand-yellow);
 }
 .bg-yellow-200 {
   background-color: var(--color-yellow-200);
 }
-
+.bg-red-500 {
+  background-color: var(--color-red-500);
+}
 /* ------------------------ Background Color ------------------------*/
-.box-shadow-xs {
+
+.brutal-shadow-xs {
   box-shadow: 3px 3px #000;
+}
+.brutal-shadow {
+  box-shadow: 6px 6px #000;
+}
+.text-shadow-black {
+  text-shadow: 3px 3px #000c;
+}
+
+/* ------------------------ Rotate  ------------------------*/
+.-rotate-2 {
+  transform: rotate(-2deg);
+}
+.rotate-12 {
+  transform: rotate(12deg);
+}
+/* ------------------------ Other  ------------------------*/
+
+.opacity-10 {
+  opacity: 0.1;
 }

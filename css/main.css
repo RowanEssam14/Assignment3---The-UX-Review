@@ -51,12 +51,42 @@ body {
 }
 
 /* General Styles */
-a {
+h1 {
+  /* font-size: 72px; */
+  font-size: 54px;
+  font-weight: 900;
+}
+a,
+button {
   cursor: pointer;
 }
 
-/* -----------Hero Section Styles---------- */
+/* ------------------- Hero Section Styles ------------------- */
+.hero {
+  border-bottom: 3px solid var(--color-black);
+  isolation: isolate;
+  overflow: hidden;
+}
+.hero .absolute-items {
+  z-index: 1;
+}
+.header {
+  margin-bottom: 40px;
+  position: fixed;
+  right: 0;
+  left: 0;
+  z-index: 999;
+}
 /* navbar */
+.nav {
+  padding: 16px;
+}
+.nav .nav-inner {
+  padding: 9px 18px;
+}
+.nav .nav-logo {
+  font-size: 22px;
+}
 .nav .link a,
 .nav .nav-action {
   transition: all 0.5s ease;
@@ -74,6 +104,28 @@ a {
 .nav .menu-toggle {
   width: 42px;
   height: 42px;
+}
+/* Absolute elements */
+.hero .box {
+  width: 96px;
+  height: 96px;
+  z-index: -9;
+  transform: rotate(45deg);
+}
+.hero .box-1 {
+  background-color: #000;
+  top: 40px;
+  left: 40px;
+}
+.hero .box-2 {
+  top: 160px;
+  right: 80px;
+  background-color: var(--color-red-500);
+}
+.hero .box-3 {
+  left: 33.3333%;
+  bottom: 80px;
+  background-color: var(--color-blue-500);
 }
 
 /* Sidebar */
@@ -114,4 +166,68 @@ a {
 .nav #sidebar:target .menu {
   transform: translateX(0);
   visibility: visible;
+}
+
+/* ---- hero content ---- */
+.hero-body {
+  padding: 108px 24px 48px 24px;
+  z-index: 1;
+}
+.hero-body .hero-inner {
+  flex-direction: column;
+  gap: 48px;
+}
+.hero-body h1,
+.hero-body p {
+  margin-bottom: 24px;
+}
+.hero-body p {
+  font-size: 18px;
+  padding: 12px;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+.hero-body .image-container {
+  width:100%;
+  height: 280px;
+}
+.hero-body .image-inner {
+  width: 100%;
+  height: 100%;
+  transition: all 0.5s;
+  position: relative;
+}
+
+.hero-body img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-body .image-container span {
+  top: 0;
+  right: 0;
+  transform: translate(10px, -50%) rotate(6deg);
+  font-size: 12px;
+}
+
+.hero-body button {
+  padding: 12px 24px;
+  font-size: 15px;
+  isolation: isolate;
+  transition: transform 0.7s ease;
+}
+
+.hero-body .button-wrapper {
+  isolation: isolate;
+}
+.hero-body .button-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: black;
+  z-index: -1;
+  transform: translate(6px, 6px);
+}
+.hero-body button:hover {
+  transform: translate(6px, 6px);
 }
