@@ -51,21 +51,36 @@ body {
 }
 
 /* General Styles */
-h1 {
-  /* font-size: 72px; */
-  font-size: 54px;
+h1,
+h2,
+h3 {
   font-weight: 900;
+}
+h1 {
+  font-size: 54px;
+}
+h2 {
+  font-size: 36px;
+}
+h3 {
+  font-size: 22px;
+}
+h4 {
+  font-size: 18px;
+  font-weight: 700;
 }
 a,
 button {
   cursor: pointer;
 }
+button {
+  border: none;
+}
 
 /* ------------------- Hero Section Styles ------------------- */
 .hero {
-  border-bottom: 3px solid var(--color-black);
-  isolation: isolate;
   overflow: hidden;
+  z-index: 1;
 }
 .hero .absolute-items {
   z-index: 1;
@@ -188,7 +203,7 @@ button {
   font-weight: 500;
 }
 .hero-body .image-container {
-  width:100%;
+  width: 100%;
   height: 280px;
 }
 .hero-body .image-inner {
@@ -230,4 +245,152 @@ button {
 }
 .hero-body button:hover {
   transform: translate(6px, 6px);
+}
+
+/* ------------------- Articles Section Styles ------------------- */
+.articles {
+  padding-block: 80px;
+  background-color: var(--color-neutral-100);
+  margin-inline: auto;
+  z-index: 0;
+}
+.articles .articles-inner {
+  margin-inline: auto;
+}
+.articles .articles-wrapper {
+  flex-wrap: wrap;
+  width: 100%;
+  padding-block: 20px;
+}
+.articles .articles-header {
+  margin-bottom: 36px;
+}
+.articles .articles-header span {
+  display: none;
+}
+
+.articles .articles-body .article-img {
+  width: fit-content;
+  margin-bottom: 12px;
+}
+.articles .articles-body img {
+  width: 160px;
+  height: 128px;
+}
+.articles .articles-body .img-tag {
+  top: -8px;
+  right: -8px;
+}
+.articles .articles-body .article {
+  flex-direction: column;
+}
+.articles .articles-body .article p,
+.articles .article-footer span {
+  font-size: 12px;
+}
+
+.articles .article {
+  transition: all 0.3s;
+}
+.articles .article:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px #000;
+}
+.articles .article:first-child:hover h4 {
+  color: var(--color-red-600);
+}
+.articles .article:nth-child(2):hover h4 {
+  color: var(--color-blue-600);
+}
+.articles .article:nth-child(3):hover h4 {
+  color: var(--color-purple-600);
+}
+
+.articles-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.articles-actions .button-wrapper {
+  position: relative;
+  isolation: isolate;
+  width: fit-content;
+}
+
+.articles-actions .button-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-black);
+  transform: translate(6px, 6px);
+  z-index: 0;
+}
+
+.articles-actions .button-wrapper button {
+  position: relative;
+  z-index: 1;
+  padding: 12px 36px;
+  border: none;
+  transition: transform 0.3s;
+  font-size: 15px;
+}
+.articles-actions .button-wrapper button:hover {
+  transform: translate(6px, 6px);
+}
+
+.article,
+.trending,
+.categories {
+  padding: 24px;
+}
+.article-sidebar {
+  padding-top: 32px;
+}
+
+.article-sidebar .trending-description span.number {
+  font-size: 27px;
+}
+.article-sidebar .trending-description:nth-of-type(1):hover p {
+  color: var(--color-red-600);
+}
+.article-sidebar .trending-description:nth-of-type(2):hover p {
+  color: var(--color-blue-500);
+}
+.article-sidebar .trending-description:nth-of-type(3):hover p {
+  color: var(--color-purple-500);
+}
+.article-sidebar .trending-description,
+.article-sidebar .categories .category {
+  transition: all 0.3s;
+}
+.article-sidebar .categories {
+  flex-grow: 1;
+}
+.article-sidebar .categories .category {
+  font-size: 12px;
+  padding: 9px 12px;
+}
+.article-sidebar .categories .category:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px #000;
+}
+.article-sidebar .categories .category:nth-of-type(1):hover {
+  background-color: var(--color-yellow-300);
+}
+.article-sidebar .categories .category:nth-of-type(2):hover {
+  background-color: var(--color-green-300);
+}
+.article-sidebar .categories .category:nth-of-type(3):hover {
+  background-color: var(--color-pink-300);
+}
+.article-sidebar .categories .category:nth-of-type(4):hover {
+  background-color: var(--color-blue-300);
+}
+.article-sidebar .categories .category:nth-of-type(5):hover {
+  background-color: var(--color-purple-300);
+}
+
+/* ------------------- Authors Section Styles ------------------- */
+.authors {
+  padding-block: 60px;
 }

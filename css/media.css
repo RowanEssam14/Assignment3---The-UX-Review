@@ -1,25 +1,14 @@
-/*code before sm is mobile because we are working mobile first*/
+/* xs */
 
-/*sm*/
-@media (min-width: 501px) and (max-width: 767px) {
-  .sm-100 {
-    width: 100;
+@media (min-width: 0px) {
+  .xs-100 {
+    width: 100%;
   }
+}
+/*sm*/
+@media (min-width: 640px) {
   .sm-50 {
     width: 50%;
-  }
-  .sm-33 {
-    width: 33.3333%;
-  }
-  .sm-25 {
-    width: 25%;
-  }
-  .sm-20 {
-    width: 20%;
-  }
-  .sm-16 {
-    /*rarely used*/
-    width: 16%;
   }
 }
 
@@ -48,10 +37,19 @@
 /*lg*/
 @media (min-width: 1024px) {
   .lg-100 {
-    width: 100;
+    width: 100%;
+  }
+  .lg-85 {
+    width: 85%;
+  }
+  .lg-65 {
+    width: 65%;
   }
   .lg-50 {
     width: 50%;
+  }
+  .lg-35 {
+    width: 35%;
   }
   .lg-33 {
     width: 33.3333%;
@@ -68,24 +66,9 @@
 }
 
 /*xl*/
-@media (min-width: 1200px) {
-  .xl-100 {
-    width: 100;
-  }
-  .xl-50 {
-    width: 50%;
-  }
-  .xl-33 {
-    width: 33.3333%;
-  }
+@media (min-width: 1280px) {
   .xl-25 {
     width: 25%;
-  }
-  .xl-20 {
-    width: 20%;
-  }
-  .xl-16 {
-    width: 16%;
   }
 }
 
@@ -120,13 +103,39 @@
   .hero-body {
     padding: 126px 28px 56px 28px;
   }
+  h2 {
+    font-size: 48px;
+  }
+  .articles .articles-body .article p {
+    font-size: 16px;
+  }
+  .articles-actions .button-wrapper button {
+    padding: 14px 42px;
+    font-size: 18px;
+  }
 }
 
+@media (min-width: 640px) {
+  .articles .articles-header span {
+    padding: 7px 12px;
+    font-size: 14px;
+    display: inline-block;
+  }
+}
 /* tablet */
 @media (min-width: 767px) {
   h1 {
     line-height: 90px;
     font-size: 72px;
+  }
+  h2 {
+    font-size: 48px;
+  }
+  h3 {
+    font-size: 30px;
+  }
+  h4 {
+    font-size: 24px;
   }
   .nav {
     padding: 16px;
@@ -169,6 +178,38 @@
     padding: 16px 32px;
     font-size: 20px;
   }
+  .articles .articles-header {
+    margin-bottom: 48px;
+  }
+  .articles .articles-header span {
+    padding: 8px 16px;
+    font-size: 16px;
+  }
+  .articles .articles-body .article p {
+    font-size: 18px;
+  }
+  .articles .article-footer span {
+    font-size: 14px;
+  }
+  .article,
+  .trending,
+  .categories {
+    padding: 32px;
+  }
+  .article-sidebar .trending-description span.number {
+    font-size: 36px;
+  }
+  .article-sidebar .categories .category {
+    font-size: 16px;
+    padding: 12px 16px;
+  }
+  .articles-actions .button-wrapper button {
+    padding: 16px 48px;
+    font-size: 20px;
+  }
+  .authors {
+    padding-block: 80px;
+  }
 }
 
 /* laptop */
@@ -191,6 +232,27 @@
   .hero-body .image-inner:hover {
     transform: rotate(2deg) translate(-4px, -4px);
   }
+  .articles .articles-body .article {
+    flex-direction: row;
+  }
+  .articles .articles-body .article-content {
+    padding-left: 24px;
+  }
+  .articles .articles-body .article-img {
+    margin-bottom: 0px;
+  }
+  .articles .footer-item {
+    width: auto;
+  }
+  .articles .footer-item span:not(:first-child) {
+    justify-content: center;
+  }
+  .article-sidebar {
+    padding: 0 0 0 24px;
+  }
+  .article-sidebar .sticky {
+    top: 32px;
+  }
 }
 
 /* laptop xl */
@@ -205,5 +267,8 @@
   }
   .nav .menu-toggle {
     display: none;
+  }
+  .articles .footer-item span {
+    justify-content: center;
   }
 }
