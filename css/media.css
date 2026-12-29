@@ -204,6 +204,66 @@
   .community-reviews .review .job {
     font-size: 12px;
   }
+  .footer {
+    padding-block: 70px;
+  }
+  .footer .brand {
+    margin-bottom: 28px;
+  }
+  .footer .brand span {
+    width: 48px;
+    height: 48px;
+    font-size: 21px;
+  }
+  .footer .brand h4 {
+    font-size: 26px;
+  }
+  .footer .brand p {
+    margin-bottom: 28px;
+  }
+  .footer .brand p,
+  .footer .footer-newsletter p {
+    font-size: 16px;
+  }
+  .footer .footer-newsletter p {
+    margin-bottom: 21px;
+  }
+  .footer .footer-categories h4,
+  .footer .footer-newsletter h4 {
+    font-size: 21px;
+    margin-bottom: 28px;
+  }
+  .footer .footer-categories li {
+    margin-bottom: 14px;
+  }
+  .footer .footer-categories li a {
+    font-size: 16px;
+  }
+  .footer .footer-newsletter input {
+    padding: 14px;
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+  .footer .footer-newsletter button {
+    padding-block: 14px;
+    font-size: 16px;
+  }
+  .footer .policy {
+    padding-top: 28px;
+  }
+  .footer .policy .copy-right {
+    font-size: 16px;
+    margin-bottom: 11px;
+  }
+  .footer .policy li {
+    margin-right: 28px;
+  }
+  .footer .policy li a {
+    font-size: 14px;
+  }
+  .footer .footer-items {
+    margin-bottom: 42px;
+  }
 }
 
 @media (min-width: 640px) {
@@ -411,6 +471,69 @@
   .community-reviews .review .job {
     font-size: 14px;
   }
+  .footer .footer-side {
+    flex-direction: row;
+  }
+  .footer {
+    padding-block: 80px;
+  }
+  .footer .brand {
+    margin-bottom: 32px;
+  }
+  .footer .brand span {
+    width: 52px;
+    height: 52px;
+    font-size: 24px;
+  }
+  .footer .brand h4 {
+    font-size: 30px;
+  }
+  .footer .brand p {
+    margin-bottom: 32px;
+  }
+  .footer .brand p,
+  .footer .footer-newsletter p {
+    font-size: 18px;
+  }
+  .footer .footer-newsletter p {
+    margin-bottom: 24px;
+  }
+  .footer .footer-categories h4,
+  .footer .footer-newsletter h4 {
+    font-size: 24px;
+    margin-bottom: 32px;
+  }
+  .footer .footer-categories li {
+    margin-bottom: 16px;
+  }
+  .footer .footer-categories li a {
+    font-size: 18px;
+  }
+  .footer .footer-newsletter input {
+    padding: 16px;
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  .footer .footer-newsletter button {
+    font-size: 18px;
+    padding-block: 16px;
+  }
+  .footer .policy {
+    padding-top: 32px;
+  }
+  .footer .policy .copy-right {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+  .footer .policy li {
+    margin-right: 32px;
+  }
+  .footer .policy li a {
+    font-size: 16px;
+  }
+  .footer .footer-items {
+    margin-bottom: 48px;
+  }
 }
 
 /* laptop */
@@ -476,6 +599,18 @@
   .community .community-inner .benefits-description {
     padding: 16px;
   }
+  .footer .footer-items {
+    flex-direction: row;
+  }
+  .footer .brand {
+    width: 30%;
+  }
+  .footer .footer-side {
+    width: 70%;
+  }
+  .footer .footer-categories {
+    padding-left: 48px;
+  }
 }
 
 /* laptop xl */
@@ -487,7 +622,8 @@
   .header,
   .hero-body,
   .authors-body,
-  .community-body {
+  .community-body,
+  .footer-inner {
     width: 85%;
   }
   .nav .menu-toggle {
@@ -498,5 +634,9 @@
   }
   .author-wrapper {
     width: calc((100% - 64px) / 3);
+  }
+  .footer .policy .policy-inner {
+    flex-direction: row;
+    justify-content: space-between;
   }
 }

@@ -83,10 +83,17 @@
 .w-32px {
   width: 32px;
 }
+.w-44px {
+  width: 44px;
+}
 /* ------------------------ Height ------------------------*/
 .h-32px {
   height: 32px;
 }
+.h-44px {
+  height: 44px;
+}
+
 /* ------------------------ Spacing ------------------------*/
 /*--------- Margin --------*/
 .mx-auto {
@@ -133,6 +140,9 @@
 .mb-8 {
   margin-bottom: 8px;
 }
+.mb-9 {
+  margin-bottom: 9px;
+}
 .mb-12 {
   margin-bottom: 12px;
 }
@@ -150,6 +160,9 @@
 }
 .mb-32 {
   margin-bottom: 32px;
+}
+.mb-36 {
+  margin-bottom: 36px;
 }
 .mb-48 {
   margin-bottom: 48px;
@@ -428,6 +441,9 @@
 }
 .bg-yellow-300 {
   background-color: var(--color-yellow-300);
+}
+.bg-yellow-400 {
+  background-color: var(--color-yellow-400);
 }
 .bg-red-50 {
   background-color: var(--color-red-50);
