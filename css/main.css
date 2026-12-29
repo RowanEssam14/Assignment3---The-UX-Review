@@ -37,12 +37,16 @@
   --color-brand-yellow: #ffd15b;
   --color-brand-text: #111;
 }
+
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
   list-style-type: none;
   text-decoration: none;
+}
+html {
+  scroll-behavior: smooth;
 }
 body {
   font-family: "Exo", sans-serif;
@@ -394,17 +398,9 @@ button {
 
 /* ------------------- Authors Section Styles ------------------- */
 .authors {
-  padding-block: 60px;
   z-index: 0;
-  isolation: isolate;
-}
-.authors h2 {
-  margin-bottom: 12px;
 }
 
-.authors .header p {
-  font-size: 15px;
-}
 .authors .author {
   transition: all 0.3s;
   flex-grow: 1;
@@ -445,7 +441,6 @@ button {
 .authors .author .socials li {
   width: 32px;
   height: 32px;
-  transition: all 0.3s;
 }
 .authors .author .socials li:hover {
   transform: translate(-2px, -2px);
@@ -460,14 +455,10 @@ button {
 .authors .author .socials li:nth-of-type(3):hover {
   background-color: var(--color-pink-600);
 }
-.authors .absolute-items {
-  background-color: #7bf1a7;
-}
 .authors .absolute-items .box {
   width: 120px;
   height: 120px;
 }
-
 .authors .absolute-items .box1 {
   top: 30px;
   right: 30px;
@@ -475,6 +466,33 @@ button {
 .authors .absolute-items .box2 {
   bottom: 30px;
   left: 30px;
+}
+/* ------------------- Community Section Styles ------------------- */
+.community .community-inner {
+  /* background-color: antiquewhite; */
+  gap: 48px;
+}
+/* .community .community-inner .community-benefits {
+  background-color: #9cbdc7;
+}
+.community .community-inner .community-reviews {
+  background-color: #83aa8b;
+} */
+
+.community .benefit .icon {
+  width: 32px;
+  height: 32px;
+}
+.community-benefits .button-wrapper:before {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background-color: var(--color-black);
+  transform: translate(6px, 6px);
+  z-index: -1;
+}
+.community-benefits .button-wrapper button:hover {
+  transform: translate(6px, 6px);
 }
 
 /* 480 */

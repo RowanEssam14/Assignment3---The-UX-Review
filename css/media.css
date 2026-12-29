@@ -116,12 +116,21 @@
     padding: 14px 42px;
     font-size: 18px;
   }
-  .authors h2 {
+  .authors,
+  .community {
+    padding-block: 80px;
+  }
+  .authors h2,
+  .community h2 {
     margin-bottom: 14px;
   }
   .authors .author img {
     width: 104px;
     height: 104px;
+  }
+  .authors .header p,
+  .community .header p {
+    font-size: 18px;
   }
   .authors .author .description {
     font-size: 14px;
@@ -145,6 +154,55 @@
   .authors .absolute-items .box2 {
     bottom: 35px;
     left: 35px;
+  }
+  .community .community-benefits h3 {
+    font-size: 32px;
+    margin-bottom: 28px;
+  }
+  .community .community-inner .benefits-description {
+    margin-bottom: 28px;
+    padding: 14px;
+    font-size: 18px;
+  }
+  .community .benefit .icon {
+    width: 38px;
+    height: 38px;
+  }
+  .community .benefit .icon i {
+    font-size: 14px;
+  }
+  .community .benefit p {
+    font-size: 16px;
+  }
+  .community-benefits .button-wrapper {
+    margin-top: 42px;
+  }
+  .community-benefits .button-wrapper button {
+    font-size: 21px;
+  }
+  .community-reviews {
+    padding: 35px;
+  }
+  .community-reviews h3 {
+    font-size: 26px;
+    margin-bottom: 28px;
+  }
+  .community-reviews .review:not(:last-child) {
+    margin-bottom: 28px;
+  }
+  .community-reviews .review .caption {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+  .community-reviews .review img {
+    width: 38px;
+    height: 38px;
+  }
+  .community-reviews .review .name {
+    font-size: 16px;
+  }
+  .community-reviews .review .job {
+    font-size: 12px;
   }
 }
 
@@ -239,16 +297,19 @@
     padding: 16px 48px;
     font-size: 20px;
   }
-  .authors {
+  .authors,
+  .community {
     padding-block: 80px;
   }
-  .authors h2 {
+  .authors h2,
+  .community h2 {
     margin-bottom: 16px;
   }
   .authors .header {
     margin-bottom: 64px;
   }
-  .authors .header p {
+  .authors .header p,
+  .community .header p {
     font-size: 20px;
   }
   .authors .author .author-tag {
@@ -297,6 +358,58 @@
   .authors .absolute-items .box2 {
     bottom: 40px;
     left: 40px;
+  }
+  .community .community-benefits h3 {
+    font-size: 36px;
+    margin-bottom: 32px;
+  }
+  .community .community-inner .benefits-description {
+    margin-bottom: 32px;
+    padding: 16px;
+    font-size: 20px;
+  }
+  .community .benefit .icon {
+    width: 44px;
+    height: 44px;
+  }
+  .community .benefit .icon i {
+    font-size: 16px;
+  }
+  .community .benefit p {
+    font-size: 18px;
+  }
+  .community-benefits .button-wrapper {
+    margin-top: 48px;
+  }
+  .community-benefits .button-wrapper button {
+    font-size: 24px;
+  }
+  .community-reviews {
+    padding: 40px;
+  }
+  .community-reviews h3 {
+    font-size: 30px;
+    margin-bottom: 32px;
+  }
+  .community-reviews .review {
+    padding: 16px 24px;
+  }
+  .community-reviews .review:not(:last-child) {
+    margin-bottom: 32px;
+  }
+  .community-reviews .review .caption {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  .community-reviews .review img {
+    width: 44px;
+    height: 44px;
+  }
+  .community-reviews .review .name {
+    font-size: 18px;
+  }
+  .community-reviews .review .job {
+    font-size: 14px;
   }
 }
 
@@ -353,6 +466,16 @@
   .author-wrapper:not(:last-child) {
     padding-bottom: 0;
   }
+  .community .community-inner {
+    gap: 64px;
+  }
+  .community .community-inner .community-benefits,
+  .community .community-inner .community-reviews {
+    width: calc((100% - 64px) / 2);
+  }
+  .community .community-inner .benefits-description {
+    padding: 16px;
+  }
 }
 
 /* laptop xl */
@@ -363,7 +486,8 @@
   }
   .header,
   .hero-body,
-  .authors-body {
+  .authors-body,
+  .community-body {
     width: 85%;
   }
   .nav .menu-toggle {
