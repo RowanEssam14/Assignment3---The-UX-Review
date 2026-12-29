@@ -49,6 +49,9 @@ body {
   font-optical-sizing: auto;
   font-style: normal;
 }
+body ::selection {
+  background-color: var(--color-brand-yellow);
+}
 
 /* General Styles */
 h1,
@@ -104,7 +107,7 @@ button {
 }
 .nav .link a,
 .nav .nav-action {
-  transition: all 0.5s ease;
+  transition: all 0.3s ease;
 }
 .nav .nav-links,
 .nav .nav-action {
@@ -125,7 +128,6 @@ button {
   width: 96px;
   height: 96px;
   z-index: -9;
-  transform: rotate(45deg);
 }
 .hero .box-1 {
   background-color: #000;
@@ -393,4 +395,92 @@ button {
 /* ------------------- Authors Section Styles ------------------- */
 .authors {
   padding-block: 60px;
+  z-index: 0;
+  isolation: isolate;
 }
+.authors h2 {
+  margin-bottom: 12px;
+}
+
+.authors .header p {
+  font-size: 15px;
+}
+.authors .author {
+  transition: all 0.3s;
+  flex-grow: 1;
+}
+.authors .author:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px #000;
+}
+.author-wrapper {
+  display: flex;
+}
+.author-wrapper:not(:last-child) {
+  padding-bottom: 24px;
+}
+.authors .author-wrapper:nth-child(1) .author:hover h4 {
+  color: var(--color-red-600);
+}
+.authors .author-wrapper:nth-child(2) .author:hover h4 {
+  color: var(--color-blue-600);
+}
+.authors .author-wrapper:nth-child(3) .author:hover h4 {
+  color: var(--color-purple-600);
+}
+
+.authors .author .author-tag {
+  padding: 3px 6px;
+  font-size: 9px;
+  top: -8px;
+  right: -8px;
+}
+.authors .author img {
+  width: 88px;
+  height: 88px;
+}
+.authors .author h4 {
+  font-size: 22px;
+}
+.authors .author .socials li {
+  width: 32px;
+  height: 32px;
+  transition: all 0.3s;
+}
+.authors .author .socials li:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px #000;
+}
+.authors .author .socials li:nth-of-type(1):hover {
+  background-color: #1da1f2;
+}
+.authors .author .socials li:nth-of-type(2):hover {
+  background-color: var(--color-blue-600);
+}
+.authors .author .socials li:nth-of-type(3):hover {
+  background-color: var(--color-pink-600);
+}
+.authors .absolute-items {
+  background-color: #7bf1a7;
+}
+.authors .absolute-items .box {
+  width: 120px;
+  height: 120px;
+}
+
+.authors .absolute-items .box1 {
+  top: 30px;
+  right: 30px;
+}
+.authors .absolute-items .box2 {
+  bottom: 30px;
+  left: 30px;
+}
+
+/* 480 */
+
+/* 767 */
+
+/* 1024 */
+
+/* 1280 */

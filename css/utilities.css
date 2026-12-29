@@ -115,6 +115,9 @@
 .mb-4 {
   margin-bottom: 4px;
 }
+.mb-6 {
+  margin-bottom: 6px;
+}
 .mb-8 {
   margin-bottom: 8px;
 }
@@ -135,6 +138,9 @@
 }
 .mb-32 {
   margin-bottom: 32px;
+}
+.mb-48 {
+  margin-bottom: 48px;
 }
 .mb-64 {
   margin-bottom: 64px;
@@ -168,6 +174,9 @@
 }
 
 /* Padding Inline */
+.px-8 {
+  padding-inline: 8px;
+}
 .px-8 {
   padding-inline: 8px;
 }
@@ -407,7 +416,7 @@
   background-color: var(--color-pink-300);
 }
 .bg-amber-300 {
-    background-color: var(--color-amber-300);
+  background-color: var(--color-amber-300);
 }
 /* ------------------------ Background Color ------------------------*/
 
@@ -440,6 +449,9 @@
 .rotate-12 {
   transform: rotate(12deg);
 }
+.rotate-45 {
+  transform: rotate(45deg);
+}
 /* ------------------------ Other  ------------------------*/
 
 .opacity-10 {
@@ -450,4 +462,10 @@
 }
 .cursor-pointer {
   cursor: pointer;
+}
+.underline {
+  width: 128px;
+  height: 8px;
+  margin-top: 16px;
+  background-color: var(--color-black);
 }
